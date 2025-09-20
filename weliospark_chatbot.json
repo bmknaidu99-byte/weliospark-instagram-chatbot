@@ -1,0 +1,43 @@
+{
+  "name": "Weliospark Instagram Chatbot",
+  "description": "Instagram chatbot for Weliospark digital marketing startup",
+  "triggers": [
+    {
+      "type": "keyword",
+      "keyword": "Spark",
+      "action": "send_message",
+      "message": "Thanks for commenting 'Spark'! ⚡\n\nHere’s a free digital marketing tip:\n\"Consistency in content is more powerful than expensive ads — post daily, even small updates build trust.\"\n\nWould you like a free consultation for your business?"
+    },
+    {
+      "type": "first_message",
+      "action": "send_message",
+      "message": "Hi 👋 Welcome to Weliospark! 🚀\nWe help businesses grow with smart digital marketing solutions.\n\nWhat would you like to know?",
+      "buttons": [
+        {
+          "title": "📌 Our Services",
+          "action": "send_message",
+          "message": "We offer:\n1️⃣ Social Media Marketing\n2️⃣ SEO & Website Growth\n3️⃣ Paid Ads & Lead Generation\n4️⃣ Branding & Content Creation\n\nWould you like me to share a detailed brochure?"
+        },
+        {
+          "title": "📅 Book a Free Consultation",
+          "action": "send_message",
+          "message": "Great! Please share your details:\n- Full Name\n- Email\n- Phone Number\n\n✅ Our team will reach out in 24 hrs."
+        },
+        {
+          "title": "❓ FAQs",
+          "action": "send_message",
+          "message": "Here are some common questions:\n\nQ: How much do services cost?\nA: Packages are flexible and tailored to your business needs.\n\nQ: How soon will I see results?\nA: Many clients see results in 30-60 days.\n\nQ: Can you handle small businesses?\nA: ✅ Absolutely! We love helping startups grow."
+        }
+      ]
+    }
+  ],
+  "lead_capture": {
+    "fields": ["Full Name", "Email", "Phone Number"],
+    "confirmation_message": "Thanks [Full Name]! Our team will contact you shortly for a free consultation."
+  },
+  "settings": {
+    "language": "en",
+    "timezone": "Asia/Kolkata",
+    "default_followup": "Hi! Just checking in, would you like to schedule your free consultation this week?"
+  }
+}
